@@ -1,0 +1,28 @@
+body{
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.btn{
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    background: #007BFF;
+}
+.index-page .form-box{
+    margin-top: 0px;
+    padding: 10px;
+    border: 2px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.result-page .result-box{
+    display: inline-block;
+    padding: 20px 40px;
+    background: #fff;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
